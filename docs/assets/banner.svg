@@ -1,9 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="t d">
-<title id="t">rm-crImg — Client-side image workspace</title><desc id="d">Original illustrative CleanPix-like workspace showing the same geometric flower in original and preview panels with JPEG, PNG and WebP format choices. No claims about provenance, watermarks or security.</desc>
-<defs><g id="bloom"><rect width="350" height="180" fill="#eae9ff"/><path d="M0 143q61-35 122 5t126-6t102 8v30H0z" fill="#a9a6da"/><path d="M174 180V96m0 54q-42-13-55-50 43 7 55 50zm0-16q37-26 62-18-16 36-62 18z" fill="#62847f" stroke="#486a62" stroke-width="3"/><g fill="#f3a688" stroke="#bd7865" stroke-width="2"><ellipse cx="174" cy="47" rx="22" ry="42"/><ellipse cx="174" cy="47" rx="22" ry="42" transform="rotate(60 174 87)"/><ellipse cx="174" cy="47" rx="22" ry="42" transform="rotate(120 174 87)"/><ellipse cx="174" cy="47" rx="22" ry="42" transform="rotate(180 174 87)"/><ellipse cx="174" cy="47" rx="22" ry="42" transform="rotate(240 174 87)"/><ellipse cx="174" cy="47" rx="22" ry="42" transform="rotate(300 174 87)"/></g><circle cx="174" cy="87" r="25" fill="#ffd677" stroke="#cbaa61" stroke-width="3"/></g></defs>
-<rect width="1200" height="360" fill="#e9f1ff"/><rect x="24" y="21" width="1152" height="318" rx="19" fill="#fff" stroke="#cad8ef" stroke-width="2"/><path d="M25 84h1151" stroke="#e5e7eb" stroke-width="2"/>
-<g font-family="system-ui,Arial" fill="#111827"><rect x="48" y="39" width="33" height="32" rx="6" fill="#0066ff"/><path d="M55 63l8-10 6 7 5-5 4 8z" fill="#fff"/><text x="95" y="64" font-size="39" font-weight="800" letter-spacing="-1">rm-crImg</text><text x="387" y="60" font-size="21" font-weight="600">CleanPix · image workspace</text><rect x="937" y="37" width="210" height="34" rx="17" fill="#eff6ff"/><text x="1042" y="60" font-size="16" text-anchor="middle" fill="#0052cc" font-weight="700">IN-BROWSER PREVIEW</text></g>
-<g transform="translate(47 106)" font-family="system-ui,Arial"><rect width="384" height="213" rx="10" fill="#f9fafb" stroke="#d1d5db"/><text x="17" y="25" font-size="17" font-weight="650" fill="#4b5563">ORIGINAL</text><g transform="translate(17 34) scale(1 .88)"><use href="#bloom"/></g></g>
-<g transform="translate(448 107)" font-family="system-ui,Arial"><path d="M18 98H251m-15-12 16 12-16 12" stroke="#0066ff" stroke-width="4" fill="none"/><rect x="53" y="67" width="159" height="63" rx="12" fill="#eff6ff" stroke="#bfdbfe"/><text x="132" y="94" text-anchor="middle" font-weight="700" font-size="19" fill="#0052cc">Image preview</text><text x="132" y="116" text-anchor="middle" font-size="15" fill="#4b5563">Format options</text><g fill="#111827" font-size="14" font-weight="650"><rect y="155" width="78" height="32" rx="5" fill="#eff6ff" stroke="#bfdbfe"/><text x="39" y="176" text-anchor="middle">JPEG</text><rect x="91" y="155" width="78" height="32" rx="5" fill="#0066ff"/><text x="130" y="176" text-anchor="middle" fill="#fff">PNG</text><rect x="181" y="155" width="78" height="32" rx="5" fill="#eff6ff" stroke="#bfdbfe"/><text x="220" y="176" text-anchor="middle">WebP</text></g></g>
-<g transform="translate(769 106)" font-family="system-ui,Arial"><rect width="384" height="213" rx="10" fill="#f9fafb" stroke="#bfdbfe" stroke-width="2"/><text x="17" y="25" font-size="17" font-weight="650" fill="#0052cc">PREVIEW</text><g transform="translate(17 34) scale(1 .88)"><use href="#bloom"/></g></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d"><title id="t">rm-crImg</title><desc id="d">An original photographic-print-inspired illustration of colorful mountains and a setting sun.</desc>
+<defs><linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#efe2f4"/><stop offset="1" stop-color="#d5baeb"/></linearGradient><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#2c3977"/><stop offset=".65" stop-color="#a7649e"/><stop offset="1" stop-color="#f9c49a"/></linearGradient><linearGradient id="peak" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#416a9a"/><stop offset="1" stop-color="#233c68"/></linearGradient><linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#daa2a7"/><stop offset="1" stop-color="#524d85"/></linearGradient><clipPath id="scene"><rect x="-196" y="-110" width="392" height="205" rx="2"/></clipPath><clipPath id="c"><rect width="1200" height="300" rx="18"/></clipPath></defs>
+<rect width="1200" height="300" rx="18" fill="url(#wall)"/>
+<g clip-path="url(#c)">
+<g transform="translate(920 150) rotate(-7)">
+<rect x="-218" y="-127" width="450" height="270" rx="7" fill="#654d80" opacity=".2" transform="translate(8 10)"/>
+<rect x="-218" y="-127" width="436" height="261" rx="5" fill="#fff9f7" stroke="#bca9d3"/>
+<g clip-path="url(#scene)">
+<rect x="-196" y="-110" width="392" height="205" fill="url(#sky)"/>
+<circle cx="77" cy="-34" r="42" fill="#ffd297"/><path d="M-196 34L-102 -50 -44 18 -20 -5 65 50 196 42V95H-196Z" fill="#c091a9"/>
+<path d="M-196 38L-117 -60 -71 -12 -31 -78 48 22 104 -30 196 39V53H-196Z" fill="url(#peak)"/>
+<path d="M-117 -60L-71 -12 -91 -24 -113 -16 -129 -28 -152 -18Z" fill="#dbe0e5" opacity=".9"/>
+<path d="M-31 -78L48 22 8 -4 -20 7 -40 -26 -67 -19Z" fill="#e8dbe4" opacity=".9"/>
+<path d="M-196 36Q-92 58 6 42T196 43V95H-196Z" fill="url(#water)"/>
+<path d="M-196 61Q-77 44 21 59T196 56M-158 76Q-44 62 72 76M28 85Q98 78 168 84" fill="none" stroke="#f3c8bb" stroke-width="1.5" opacity=".7"/>
+<path d="M-196 92L-161 36 -144 66 -127 45 -106 81 -70 95ZM196 47L165 12 151 48 139 33 126 72 90 95H196Z" fill="#27334f"/>
+</g>
+<path d="M-196 106H196" stroke="#e6dfe9" stroke-width="1.2"/>
+</g>
+</g>
+<text x="69" y="174" fill="#392750" font-family="Arial,sans-serif" font-weight="800" font-size="101" letter-spacing="-5">rm-crImg</text>
+<text x="76" y="222" fill="#574474" font-family="Arial,sans-serif" font-size="29">Client-side image workspace</text>
 </svg>
