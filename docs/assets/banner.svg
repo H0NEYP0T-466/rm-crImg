@@ -1,23 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d"><title id="t">rm-crImg</title><desc id="d">An original photographic-print-inspired illustration of colorful mountains and a setting sun.</desc>
-<defs><linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#efe2f4"/><stop offset="1" stop-color="#d5baeb"/></linearGradient><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#2c3977"/><stop offset=".65" stop-color="#a7649e"/><stop offset="1" stop-color="#f9c49a"/></linearGradient><linearGradient id="peak" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#416a9a"/><stop offset="1" stop-color="#233c68"/></linearGradient><linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#daa2a7"/><stop offset="1" stop-color="#524d85"/></linearGradient><clipPath id="scene"><rect x="-196" y="-110" width="392" height="205" rx="2"/></clipPath><clipPath id="c"><rect width="1200" height="300" rx="18"/></clipPath></defs>
-<rect width="1200" height="300" rx="18" fill="url(#wall)"/>
-<g clip-path="url(#c)">
-<g transform="translate(920 150) rotate(-7)">
-<rect x="-218" y="-127" width="450" height="270" rx="7" fill="#654d80" opacity=".2" transform="translate(8 10)"/>
-<rect x="-218" y="-127" width="436" height="261" rx="5" fill="#fff9f7" stroke="#bca9d3"/>
-<g clip-path="url(#scene)">
-<rect x="-196" y="-110" width="392" height="205" fill="url(#sky)"/>
-<circle cx="77" cy="-34" r="42" fill="#ffd297"/><path d="M-196 34L-102 -50 -44 18 -20 -5 65 50 196 42V95H-196Z" fill="#c091a9"/>
-<path d="M-196 38L-117 -60 -71 -12 -31 -78 48 22 104 -30 196 39V53H-196Z" fill="url(#peak)"/>
-<path d="M-117 -60L-71 -12 -91 -24 -113 -16 -129 -28 -152 -18Z" fill="#dbe0e5" opacity=".9"/>
-<path d="M-31 -78L48 22 8 -4 -20 7 -40 -26 -67 -19Z" fill="#e8dbe4" opacity=".9"/>
-<path d="M-196 36Q-92 58 6 42T196 43V95H-196Z" fill="url(#water)"/>
-<path d="M-196 61Q-77 44 21 59T196 56M-158 76Q-44 62 72 76M28 85Q98 78 168 84" fill="none" stroke="#f3c8bb" stroke-width="1.5" opacity=".7"/>
-<path d="M-196 92L-161 36 -144 66 -127 45 -106 81 -70 95ZM196 47L165 12 151 48 139 33 126 72 90 95H196Z" fill="#27334f"/>
-</g>
-<path d="M-196 106H196" stroke="#e6dfe9" stroke-width="1.2"/>
-</g>
-</g>
-<text x="69" y="174" fill="#392750" font-family="Arial,sans-serif" font-weight="800" font-size="101" letter-spacing="-5">rm-crImg</text>
-<text x="76" y="222" fill="#574474" font-family="Arial,sans-serif" font-size="29">Client-side image workspace</text>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+  <title id="t">rm-crImg</title>
+  <desc id="d">An illustration of a sunset photo copied without the EXIF and GPS tags.</desc>
+  <defs>
+    <g id="photo">
+      <rect width="216" height="190" rx="9" fill="#fff9ee"/>
+      <path fill="#ff997c" d="M10 10h196v170H10z"/>
+      <circle cx="136" cy="78" r="41" fill="#ffe098"/>
+      <path fill="#ad5160" d="M10 84l41-19 67 57 88-36v94H10z"/>
+      <path fill="#463659" d="M10 160l66-45 38 15 92-55v105H10z"/>
+      <path fill="#262439" d="M10 122l60 12 86 46H10z"/>
+    </g>
+  </defs>
+  <path fill="#202131" d="M0 0h1200v300H0z"/>
+  <g font-family="Arial, sans-serif">
+    <text x="50" y="146" fill="#fff9ee" font-size="105" font-weight="bold" letter-spacing="-4">rm-crImg</text>
+    <text x="55" y="207" fill="#ffb39e" font-size="31">Remove photo metadata locally</text>
+    <use xlink:href="#photo" x="592" y="55"/>
+    <use xlink:href="#photo" x="931" y="55"/>
+    <path d="M838 150h60l-23-23m23 23-23 23" fill="none" stroke="#fff9ee" stroke-width="8"/>
+    <g transform="translate(562 190) rotate(-7)">
+      <rect width="110" height="48" rx="7" fill="#ffe098"/>
+      <text x="23" y="34" font-size="27" font-weight="bold" fill="#242334">EXIF</text>
+    </g>
+    <g transform="translate(691 219) rotate(6)">
+      <rect width="100" height="48" rx="7" fill="#ff997c"/>
+      <text x="20" y="34" font-size="27" font-weight="bold" fill="#242334">GPS</text>
+    </g>
+  </g>
 </svg>
